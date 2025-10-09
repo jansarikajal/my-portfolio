@@ -1,11 +1,46 @@
-import React from "react";
+// import React from "react";
 
-const Footer = () => {
+// const Footer = () => {
+//   return (
+//     <footer className="bg-white dark:bg-gray-900 py-6 text-center border-t dark:border-gray-700 text-gray-900 dark:text-white">
+//       <p>© 2025 Kajal Jansari. All rights reserved.</p>
+//     </footer>
+//   );
+// };
+
+// export default Footer;
+// src/components/Footer.jsx
+ 
+import footerIcon from '../assets/footer_icon.png'
+export default function Footer() {
   return (
-    <footer className="bg-white dark:bg-gray-900 py-6 text-center border-t dark:border-gray-700 text-gray-900 dark:text-white">
-      <p>© 2025 Kajal Jansari. All rights reserved.</p>
+    <footer className="bg-black text-white py-16 px-6 mt-auto">
+      <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+        {/* Left content */}
+        <div className="mb-10 md:mb-0 text-left">
+          <h2 className="text-2xl font-semibold mb-2">Let’s work together!</h2>
+          <p className="mb-6 text-gray-300">jansarikajal17091995@gmail.com</p>
+
+          <h3 className="text-lg font-medium mb-1">Socials</h3>
+          <a
+            href="https://www.linkedin.com/in/jansari-kajal-915532152"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-400 underline hover:text-blue-500"
+          >
+            LinkedIn
+          </a>
+        </div>
+
+        {/* Right image/avatar */}
+        <div className="bg-white rounded-full p-2 w-24 h-24 flex items-center justify-center">
+          <img
+            src={footerIcon}
+            alt="Avatar"
+            className="w-16 h-16"
+          />
+        </div>
+      </div>
     </footer>
   );
-};
-
-export default Footer;
+}
