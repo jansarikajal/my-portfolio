@@ -29,7 +29,7 @@ function App() {
         <Navbar />
       {/* Main Content */}
 
-      <main className="flex-grow mr-[200px] ml-[200px] ">
+  <main className="flex-grow mx-4 sm:mx-8 md:mx-16 lg:mx-32 xl:mx-48">
         {/* your sections go here */}
         <Hero />
         <ProjectsSection/>
