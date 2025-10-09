@@ -130,84 +130,82 @@
 //   );
 // }
 
-// IndustriesExperience.tsx
-import { motion, useMotionValue, useTransform } from "framer-motion";
-import { useRef, useEffect, useState } from "react";
-import dummyImage from "../assets/dummyImage.jpg"
 
+import { useRef, useEffect, useState } from "react";
+import { motion } from "framer-motion";
+import dummyImage from "../assets/dummyImage.jpg";
 const industries = [
   { id: 1, title: "Automotive" },
-  { id: 2, title: "Automotive" },
-  { id: 3, title: "Automotive" },
-  { id: 4, title: "Automotive" },
-  { id: 5, title: "Automotive" },
+  { id: 4, title: "Health & Fitness" },
+  { id: 6, title: "Social Networking" },
+  { id: 7, title: "Media & eLearning" },
+  { id: 5, title: "Insurance" },
+  { id: 2, title: "Hospitality" },
+  { id: 3, title: "Education" },
 ];
 
-export default function IndustriesExperience() {
-  const carouselRef = useRef<HTMLDivElement>(null);
+export default function Industries() {
+  const carouselRef = useRef(null);
   const [width, setWidth] = useState(0);
 
   useEffect(() => {
     if (carouselRef.current) {
-      setWidth(
-        carouselRef.current.scrollWidth - carouselRef.current.offsetWidth
-      );
+      // Add extra 32px (8 * 4) for px-8 padding on right so last item is visible
+      setWidth(carouselRef.current.scrollWidth - carouselRef.current.offsetWidth + 32);
     }
   }, []);
 
   return (
-    <div className="bg-[#eaf4fb] min-h-screen flex flex-col items-center py-16 px-4">
+  <section className="flex flex-col items-center mb-[37px]">
       {/* Header */}
       <div className="text-center max-w-2xl">
-        <h2 className="text-4xl font-semibold mb-4">Industries & Experience</h2>
-        <p className="text-gray-600">
-          Lorem ipsum dolor sit amet consectetur adipiscing eli lectus etiam
-          malesuada nunc lacus velit vitae egestas i
+        <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[64px] xl:text-[64px] 2xl:text-[63px] font-medium mb-4 font-hiragino">Industries & Experience</h2>
+        <p className="text-[#3a3838] text-[16px] md:text-[18px] lg:text-[24px] xl:text-[24px] 2xl:text-[24px] font-medium font-hiragino">
+          Lorem ipsum dolor sit amet consectetur adipiscing eli lectus etiam malesuada nunc lacus velit vitae egestas i
         </p>
       </div>
 
-      {/* Carousel with gradient fades */}
-      <div className="relative w-full max-w-5xl mt-12 overflow-hidden">
-        {/* Gradient fades */}
+      {/* Draggable Carousel Section (mouse & touch supported) */}
+      <div className="relative w-full max-w-5xl mt-12 overflow-hidden select-none">
+        {/* Left Gradient */}
         <div className="absolute left-0 top-0 h-full w-16 bg-gradient-to-r from-black/60 to-transparent z-10 pointer-events-none" />
+        {/* Right Gradient */}
         <div className="absolute right-0 top-0 h-full w-16 bg-gradient-to-l from-black/60 to-transparent z-10 pointer-events-none" />
 
-        {/* Draggable carousel */}
         <motion.div
           ref={carouselRef}
-          className="cursor-grab active:cursor-grabbing"
+          className="cursor-grab active:cursor-grabbing px-8 touch-pan-x"
+          drag="x"
+          dragConstraints={{ right: 0, left: -width }}
         >
-          <motion.div
-            className="flex gap-6"
-            drag="x"
-            dragConstraints={{ right: 0, left: -width }}
-          >
+          <div className="flex gap-6 pr-8">
             {industries.map((item) => (
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 key={item.id}
-                className="min-w-[200px] flex-shrink-0 rounded-xl overflow-hidden bg-white shadow-sm"
+                className="min-w-[186px] flex-shrink-0 rounded-xl overflow-hidden bg-white shadow-sm"
               >
-                <div className="w-full h-[200px] bg-gradient-to-tr from-pink-200 to-orange-100 flex items-center justify-center">
+                <div className="w-full h-[184px] bg-gradient-to-tr from-pink-200 to-orange-100 flex items-center justify-center">
                   <img
                     src={dummyImage}
                     alt={item.title}
                     className="object-cover w-full h-full"
                   />
                 </div>
-                <div className="text-center py-3 text-gray-800 font-medium">
+                <div className="text-center py-3 text-gray-800 font-medium font-hiragino">
                   {item.title}
                 </div>
               </motion.div>
             ))}
-          </motion.div>
+          </div>
         </motion.div>
+        <div className="text-center text-xs text-gray-400 mt-2">Drag with mouse or swipe with finger</div>
       </div>
 
       {/* CTA Button */}
-      <button className="mt-16 bg-[#D32F2F] hover:bg-red-700 text-white text-lg px-12 py-3 rounded-md transition">
-        CTA Button
-      </button>
-    </div>
+      {/* <button className="mt-16 bg-[#D32F2F] hover:bg-red-700 text-white text-lg px-12 py-3 rounded-md transition font-hiragino">
+        Learn More
+      </button> */}
+    </section>
   );
 }
