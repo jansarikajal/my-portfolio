@@ -33,8 +33,8 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo - Left aligned */}
           <div className="flex-shrink-0">
-            <div className="w-40 h-12 flex items-center justify-center">
-              <span className="text-black-600 font-semibold font-kanit text-[36px]">Logo</span>
+            <div className="h-12 flex items-center justify-center">
+              <span className="text-black-600 font-semibold font-kanit text-[36px]">Kajal Jansari</span>
             </div>
           </div>
 
@@ -42,22 +42,28 @@ const Navbar = () => {
           <div className="hidden md:block">
             <div className="flex items-center space-x-8">
               <a
+                href="#projects"
+                className="text-black-600 hover:text-gray-900 px-3 py-2 text-base font-semibold font-kanit text-[20px] transition-colors duration-200"
+              >
+                Project
+              </a>
+              <a
                 href="#about"
                 className="text-black-600 hover:text-gray-900 px-3 py-2 text-base font-semibold font-kanit text-[20px] transition-colors duration-200"
               >
                 About
               </a>
               <a
-                href="#service"
+                href="#services"
                 className="text-black-600 hover:text-gray-900 px-3 py-2 text-base font-semibold font-kanit text-[20px] transition-colors duration-200"
               >
-                Service
+                Services
               </a>
               <a
-                href="#resume"
+                href="#industries"
                 className="text-black-600 hover:text-gray-900 px-3 py-2 text-base font-semibold font-kanit text-[20px] transition-colors duration-200"
               >
-                Resume
+                Industries
               </a>
               <button 
               className="bg-[#DA2C38] hover:bg-[#b8242f] text-white px-6 py-2 rounded-md text-base font-semibold font-kanit text-[20px] transition-colors duration-200 shadow-sm"

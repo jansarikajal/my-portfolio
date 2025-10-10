@@ -14,12 +14,21 @@
 import footerIcon from '../assets/footer_icon.png'
 export default function Footer() {
   return (
-    <footer className="bg-black  py-16 px-6 mt-auto">
+    <footer className="bg-black py-16 px-6 mt-auto">
       <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row justify-between items-center">
         {/* Left content */}
         <div className="mb-10 md:mb-0 text-left">
           <h2 className="text-[28px] 2xl:text-[64px] text-white font-medium mb-2 font-hiragino">Let’s work together!</h2>
           <p className="mb-6 text-white text-[16px] 2xl:text-[36px] font-medium font-hiragino">jansarikajal17091995@gmail.com</p>
+
+          <h3 className="text-[28px] 2xl:text-[64px] text-white font-medium mb-1 font-hiragino">Quick Links</h3>
+          <div className="flex flex-wrap gap-4 mb-4">
+            <a href="#about" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[32px] font-hiragino">About</a>
+            <a href="#service" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[32px] font-hiragino">Service</a>
+            <a href="#project" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[32px] font-hiragino">Project</a>
+            <a href="#industries" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[32px] font-hiragino">Industries</a>
+            <a href="#contact" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[32px] font-hiragino">Contact</a>
+          </div>
 
           <h3 className="text-[28px] 2xl:text-[64px] text-white font-medium mb-1 font-hiragino">Socials</h3>
           <a

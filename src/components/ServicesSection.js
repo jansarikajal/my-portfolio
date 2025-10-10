@@ -28,7 +28,7 @@ const cardVariants = {
 
 export default function Services() {
   return (
-    <section className="flex flex-col items-center mb-[37px]">
+    <section id="services" className="flex flex-col items-center mb-[37px]">
       {/* // className="py-8 sm:py-12 md:py-16 px-2 sm:px-4" */}
   <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[36px] xl:text-[36px] 2xl:text-[63px] font-medium mb-4 font-hiragino text-center">
     {/* sm:mb-10 md:mb-[40px] lg:mb-[56px] xl:mb-[86px] 2xl:mb-[86px]  */}

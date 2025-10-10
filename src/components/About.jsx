@@ -327,7 +327,7 @@ const AboutMe = () => {
   };
 
   return (
-    <section className="bg-[#EAF2FA] min-h-screen flex flex-col items-center justify-center px-4 sm:px-6 md:px-10 py-8 sm:py-12 font-hiragino">
+    <section id="about" className="flex flex-col items-center mb-[37px]">
       {/* About Section */}
       <div className="flex flex-col md:flex-row items-center gap-8 md:gap-10 max-w-5xl w-full">
         {/* Image */}

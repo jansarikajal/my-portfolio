@@ -83,14 +83,9 @@ import { motion } from "framer-motion";
 const ProjectsSection = () => {
   return (
     <section
+    id="projects"
       className="
-        bg-[#EAF2FA] 
-        py-16 px-4 
-        sm:px-6 
-        md:px-8 
-        lg:px-12 
-        xl:px-16 
-        2xl:px-20 
+        mb-[37px]
         flex flex-col md:flex-row 
         items-center justify-between 
         gap-12 overflow-hidden
