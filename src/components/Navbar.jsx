@@ -120,6 +120,13 @@ const Navbar = () => {
         {/* Mobile Navigation Menu */}
         <div className={`${isMenuOpen ? 'block' : 'hidden'} md:hidden`}>
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+             <a
+              href="#projects"
+              className="text-gray-700 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Project
+            </a>
             <a
               href="#about"
               className="text-gray-700 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
@@ -135,11 +142,11 @@ const Navbar = () => {
               Service
             </a>
             <a
-              href="#resume"
+              href="#industries"
               className="text-gray-700 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
               onClick={() => setIsMenuOpen(false)}
             >
-              Resume
+              Industries
             </a>
             <button 
               className="w-full bg-[#DA2C38] hover:bg-[#b8242f] text-white px-4 py-2 rounded-md text-base font-semibold font-kanit text-[20px] transition-colors duration-200 shadow-sm  mt-2"

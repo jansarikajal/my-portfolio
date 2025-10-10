@@ -363,7 +363,7 @@ const AboutMe = () => {
           </p>
 
           {/* Skill Buttons */}
-          <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
+          {!showMore && <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
             {[
               "React native", "React", "Redux", "JavaScript", "REST API", "GraphQL"
             ].map(
@@ -377,7 +377,7 @@ const AboutMe = () => {
                 </motion.button>
               )
             )}
-          </div>
+          </div>}
 
           {/* Read More Button */}
           <motion.button
