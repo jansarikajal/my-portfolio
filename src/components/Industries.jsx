@@ -159,8 +159,8 @@ export default function Industries() {
   <section className="flex flex-col items-center mb-[37px]">
       {/* Header */}
       <div className="text-center max-w-2xl">
-        <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[64px] xl:text-[64px] 2xl:text-[63px] font-medium mb-4 font-hiragino">Industries & Experience</h2>
-        <p className="text-[#3a3838] text-[16px] md:text-[18px] lg:text-[24px] xl:text-[24px] 2xl:text-[24px] font-medium font-hiragino">
+        <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[36px] xl:text-[36px] 2xl:text-[63px] font-medium mb-4 font-hiragino">Industries & Experience</h2>
+        <p className="text-[#3a3838] text-[16px] md:text-[18px] lg:text-[24p18pxx] xl:text-[18px] 2xl:text-[24px] font-medium font-hiragino">
           Lorem ipsum dolor sit amet consectetur adipiscing eli lectus etiam malesuada nunc lacus velit vitae egestas i
         </p>
       </div>
@@ -192,7 +192,7 @@ export default function Industries() {
                     className="object-cover w-full h-full"
                   />
                 </div>
-                <div className="text-center py-3 text-gray-800 font-medium font-hiragino">
+                <div className="text-center py-3 text-black text-16px sm:text-[16px] md:text-[18px] lg:text-[18px] xl:text-[18px] 2xl:text-[18px]  font-medium font-hiragino">
                   {item.title}
                 </div>
               </motion.div>
