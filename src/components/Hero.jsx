@@ -45,7 +45,7 @@ const Hero = () => {
       {/* Subtext */}
       <motion.p
         className="
-          max-w-3xl mx-auto font-hiragino font-medium
+          font-hiragino font-medium
           text-[18px] sm:text-[18px] md:text-[18px] lg:text-[20px] xl:text-[24px] 2xl:text-[24px]
           leading-[1.4] tracking-normal
           text-[#3A3838] text-center align-middle
@@ -54,6 +54,7 @@ const Hero = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.8, duration: 1, ease: "easeOut" }}
       >
+        {/*  max-w-3xl mx-auto */}
         Experienced React Native Developer with 5+ years in building cross-platform apps across domains like automotive, hospitality, education, fitness, insurance, and social networking — delivering seamless UI/UX, API integrations, and payment solutions.
         {/* Skilled in React Native, React.js, Redux, REST APIs, Stripe, and Firebase, creating fast, reliable, and engaging digital experiences. */}
       </motion.p>
