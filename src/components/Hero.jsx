@@ -298,7 +298,7 @@ import profilePic from "../assets/kajal.png"; // your image path
 
 const Hero = () => {
   return (
-    <section className="flex flex-col items-center justify-center text-center px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 py-16 overflow-hidden">
+    <section className="flex flex-col items-center justify-center text-center px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 py-32 overflow-hidden">
       {/* Profile Image */}
       <motion.div
         className="relative mb-8"
@@ -306,7 +306,7 @@ const Hero = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, ease: "easeOut" }}
       >
-        <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 lg:w-36 lg:h-36 xl:w-40 xl:h-40 rounded-full bg-yellow-400 flex items-center justify-center overflow-hidden shadow-lg">
+        <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 lg:w-36 lg:h-36 xl:w-40 xl:h-40 rounded-full  flex items-center justify-center overflow-hidden">
           <img
             src={profilePic}
             alt="Kajal Jansari"
@@ -319,9 +319,9 @@ const Hero = () => {
       <motion.h1
         className="
           font-hiragino font-medium 
-          text-[32px] sm:text-[40px] md:text-[52px] lg:text-[60px] xl:text-[72px] 2xl:text-[96px]
+          text-[28px] sm:text-[32px] md:text-[48px] lg:text-[54px] xl:text-[64px] 2xl:text-[96px]
           leading-[1.1] tracking-normal
-          text-gray-900 mb-6 text-center align-middle
+           text-black mb-6 text-center align-middle
         "
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -329,7 +329,8 @@ const Hero = () => {
       >
         I’m Kajal, and I am a senior
         <br />
-        <span className="block mt-2 font-bold text-[28px] sm:text-[36px] md:text-[48px] lg:text-[56px] xl:text-[64px] 2xl:text-[96px] leading-[1.1] text-black">
+        <span className="block mt-2  font-hiragino font-medium 
+           text-[28px] sm:text-[32px] md:text-[48px] lg:text-[54px] xl:text-[64px] 2xl:text-[96px] leading-[1.1] text-black">
           Front-End Developer
         </span>
       </motion.h1>
@@ -337,22 +338,22 @@ const Hero = () => {
       {/* Subtext */}
       <motion.p
         className="
-          max-w-3xl mx-auto font-hiragino font-medium 
-          text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[22px] 2xl:text-[24px]
+          max-w-3xl mx-auto font-hiragino font-medium
+          text-[16px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[24px] 2xl:text-[28px]
           leading-[1.4] tracking-normal
-          text-gray-700 text-center align-middle
+          text-[#3A3838] text-center align-middle
         "
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.8, duration: 1, ease: "easeOut" }}
       >
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lectus etiam
-        malesuada nunc lacus, velit vitae egestas in.
+        Experienced React Native Developer with 5+ years in building cross-platform apps across domains like automotive, hospitality, education, fitness, insurance, and social networking — delivering seamless UI/UX, API integrations, and payment solutions.
+        Skilled in React Native, React.js, Redux, REST APIs, Stripe, and Firebase, creating fast, reliable, and engaging digital experiences.
       </motion.p>
 
       {/* Decorative Line */}
       <motion.div
-        className="inline-block border-b-2 border-gray-400 mt-10 px-10 sm:px-14 md:px-16 lg:px-20 xl:px-24 2xl:px-32"
+        className="border-b border-[#696969] mt-10 mx-auto max-w-3xl w-full"
         initial={{ scaleX: 0 }}
         animate={{ scaleX: 1 }}
         transition={{ delay: 1.2, duration: 0.8, ease: "easeOut" }}
