@@ -85,12 +85,13 @@ const ProjectsSection = () => {
     <section
     id="projects"
       className="
-        mb-[37px]
+        px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 mb-[57px]
         flex flex-col md:flex-row 
         items-center justify-between 
         gap-12 overflow-hidden
       "
     >
+      {/*  // mb-[37px] */}
       {/* Left Text Section */}
       <motion.div
         className="flex-1 max-w-xl text-center md:text-left"
@@ -99,22 +100,24 @@ const ProjectsSection = () => {
         transition={{ duration: 1, ease: "easeOut" }}
       >
         <h2
-          className="
-            font-hiragino font-medium 
-            text-[22px] sm:text-[26px] md:text-[30px] lg:text-[32px] xl:text-[32px] 2xl:text-[48px]
-            text-black mb-6 leading-[1.1] tracking-normal
-          "
+          // className="
+          //   font-hiragino font-medium 
+          //   text-[22px] sm:text-[26px] md:text-[30px] lg:text-[32px] xl:text-[32px] 2xl:text-[48px]
+          //   text-black mb-6 leading-[1.1] tracking-normal
+          // "
+          className="text-2xl sm:text-3xl md:text-4xl font-bold text-black mb-4 font-hiragino font-medium"
         >
           Projects I’ve Worked On
         </h2>
 
         <p
-          className="
-            font-hiragino font-medium 
-            text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
-            leading-[1.4] md:leading-[1.3] tracking-normal 
-            text-black
-          "
+          // className="
+          //   font-hiragino font-regular 
+          //   text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
+          //   leading-[1.4] md:leading-[1.3] tracking-normal 
+          //   text-black
+          // "
+          className="text-black max-w-lg mb-6 text-base sm:text-lg md:text-xl font-hiragino font-regular"
         >
           Lorem ipsum dolor sit amet consectetur adipiscing elit lectus etiam
           malesuada nunc lacus velit vitae egestas i. Lorem ipsum dolor sit amet

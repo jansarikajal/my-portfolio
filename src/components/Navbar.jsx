@@ -34,7 +34,7 @@ const Navbar = () => {
           {/* Logo - Left aligned */}
           <div className="flex-shrink-0">
             <div className="h-12 flex items-center justify-center">
-              <span className="text-black-600 font-semibold font-kanit text-[36px]">Kajal Jansari</span>
+              <span className="text-black-600 font-semibold font-kanit text-[28px]">Kajal Jansari</span>
             </div>
           </div>
 

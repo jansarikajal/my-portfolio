@@ -156,7 +156,7 @@ export default function Industries() {
   }, []);
 
   return (
-  <section id="industries" className="flex flex-col items-center mb-[37px]">
+  <section id="industries" className="flex flex-col items-center px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 mb-[57px]">
       {/* Header */}
       <div className="text-center max-w-2xl">
         <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[36px] xl:text-[36px] 2xl:text-[63px] font-medium mb-4 font-hiragino">Industries & Experience</h2>

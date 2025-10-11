@@ -28,13 +28,13 @@ const cardVariants = {
 
 export default function Services() {
   return (
-    <section id="services" className="flex flex-col items-center mb-[37px]">
+    <section id="services" className="flex flex-col items-center px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 mb-[57px]">
       {/* // className="py-8 sm:py-12 md:py-16 px-2 sm:px-4" */}
-  <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[36px] xl:text-[36px] 2xl:text-[63px] font-medium mb-4 font-hiragino text-center">
+  <h2 className="text-[28px] sm:text-[28px] md:text-[36px] lg:text-[36px] xl:text-[36px] 2xl:text-[63px] font-medium mb-6 font-hiragino text-center">
     {/* sm:mb-10 md:mb-[40px] lg:mb-[56px] xl:mb-[86px] 2xl:mb-[86px]  */}
         Services & Expertise
       </h2>
-      <div className="flex flex-col lg:flex-row gap-6 sm:gap-8 justify-center items-stretch">
+      <div className="flex flex-col lg:flex-row gap-6 sm:gap-8 w-[100%]">
         {services.map((service, index) => (
           <motion.div
             key={index}
@@ -42,15 +42,15 @@ export default function Services() {
             initial="hidden"
             animate="visible"
             transition={{ duration: 0.4, delay: index * 0.2 }}
-            className="bg-white rounded-xl shadow-md p-4 sm:p-6 w-full sm:max-w-sm md:max-w-md lg:max-w-md xl:max-w-md 2xl:max-w-lg min-w-[260px] flex-shrink-0"
+            className="bg-white rounded-xl shadow-md p-4 sm:p-6 w-full w-[100%] sm:w-[100%] md:w-[50%] min-w-[260px] flex-shrink-0"
           >
             <div className="mb-4">{service.icon}</div>
             <h3
-              className="font-medium text-[20px] text-20px sm:text-[20px] md:text-[20px] lg:text-[24px] xl:text-[28px] 2x:-text-[32px] leading-[100%] tracking-[0] text-black font-hiragino mb-2"
+              className="font-medium text-[20px] text-20px sm:text-[20px] md:text-[20px] lg:text-[24px] xl:text-[28px] 2x:-text-[32px] leading-[100%] tracking-[0] text-black font-hiragino mb-6"
               style={{ verticalAlign: 'middle' }}
             >{service.title}</h3>
             <p
-              className="font-medium text-[14px] sm:text-[14px] md:text-[14px] lg:text-[16px] xl:text-[16px] 2xl-text-[20px] leading-[100%] tracking-[0] text-black font-hiragino mb-4"
+              className="font-regular text-[16px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[20px] 2xl-text-[20px] leading-[100%] tracking-[0] text-black font-hiragino mb-6"
               style={{ verticalAlign: 'middle' }}
             >{service.description}</p>
             <ul className="space-y-2 mb-4 text-left">
