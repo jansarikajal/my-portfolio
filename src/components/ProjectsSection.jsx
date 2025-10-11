@@ -111,19 +111,16 @@ const ProjectsSection = () => {
         </h2>
 
         <p
-          // className="
-          //   font-hiragino font-regular 
-          //   text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
-          //   leading-[1.4] md:leading-[1.3] tracking-normal 
-          //   text-black
-          // "
-          className="text-black max-w-lg mb-6 text-base sm:text-lg md:text-xl font-hiragino font-regular"
+          className="
+            font-hiragino font-regular 
+            text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
+            leading-[1.4] md:leading-[1.3] tracking-normal 
+            text-black
+          "
+          // className="text-black max-w-lg mb-6 text-base sm:text-lg md:text-xl font-hiragino font-regular"
         >
-          Lorem ipsum dolor sit amet consectetur adipiscing elit lectus etiam
-          malesuada nunc lacus velit vitae egestas i. Lorem ipsum dolor sit amet
-          consectetur adipiscing elit lectus etiam malesuada nunc lacus velit
-          vitae egestas i. Lorem ipsum dolor sit amet consectetur adipiscing
-          elit lectus etiam malesuada nunc lacus velit vitae egestas i.
+          {/* I’ve worked on diverse projects across multiple industries, each focused on creating seamless, engaging, and high-performing digital experiences. From developing a Social Selling App in the automotive sector with custom animations and Stripe payments, to building a Food Delivery App that enhanced geolocation accuracy and user experience for a Japanese restaurant. In the Education domain, I built a Mood Analysis Platform with Stripe subscriptions to support student wellbeing. For Health & Fitness, I delivered the Mediyoga App featuring offline video access and Apple Pay integration. I also created a Motorcycle Insurance App that simplified policy management and achieved 5,000+ downloads. My Social Networking app fostered real-time community engagement through geolocation and Firebase chat, while my Media & eLearning Platform combined on-demand learning with live video conferencing via Agora.io and Stripe. Each project reflects my passion for crafting impactful, user-centered solutions using React Native and modern web technologies. */}
+        I’ve worked on a wide range of projects across industries, building fast, engaging, and user-focused digital products. From developing a Social Selling App with Stripe payments and custom animations to creating a Food Delivery App that improved geolocation and delivery tracking. In Education, I built a Mood Analysis Platform supporting student wellbeing with Stripe subscriptions. For Health & Fitness, I delivered the Mediyoga App featuring offline video streaming and Apple Pay. I also developed a Motorcycle Insurance App with Stripe and Lottie animations, achieving 5,000+ downloads. My Social Networking App enabled real-time chat and geolocation features, while my Media & eLearning Platform blended live conferencing and on-demand learning using Agora.io and React Native technologies.
         </p>
       </motion.div>
 

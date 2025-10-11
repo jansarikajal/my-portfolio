@@ -109,7 +109,15 @@ const AboutMe = () => {
           className="flex-1 max-w-xl text-center md:text-left"
         >
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-black mb-4 font-hiragino font-medium">About Me:</h2>
-          <p className="text-black max-w-lg mb-6 text-base sm:text-lg md:text-xl font-hiragino font-regular">
+          <p 
+          className="
+            font-hiragino font-regular 
+            text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
+            leading-[1.4] md:leading-[1.3] tracking-normal 
+            text-black
+          "
+          // className="text-black max-w-lg mb-6 text-base sm:text-lg md:text-xl font-hiragino font-regular"
+          >
             I am a Frontend Developer specialising in React and React Native with
             over 6 years of experience building both web applications and mobile
             apps for iOS and Android. I've successfully delivered projects across
