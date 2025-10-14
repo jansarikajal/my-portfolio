@@ -176,9 +176,22 @@ export default function Industries() {
       {/* Draggable + Auto-scrolling Carousel */}
       <div className="relative w-full max-w-5xl mt-12 overflow-hidden select-none">
         {/* Gradients */}
-        <div className="absolute left-0 top-0 h-full w-16 bg-gradient-to-r from-black/60 to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 h-full w-16 bg-gradient-to-l from-black/60 to-transparent z-10 pointer-events-none" />
-
+        {/* <div className="absolute left-0 top-0 h-full w-16 bg-gradient-to-r from-black/60 to-transparent z-10 pointer-events-none" /> */}
+        {/* <div className="absolute right-0 top-0 h-full w-16 bg-gradient-to-l from-black/60 to-transparent z-10 pointer-events-none" /> */}
+              {/* 🪄 Left Mask - matches #EAF2FA */}
+        <div
+          className="absolute left-0 top-0 h-full w-24 bg-[#EAF2FA] z-10 pointer-events-none 
+          [mask-image:linear-gradient(to_right,rgba(234,242,250,1),rgba(234,242,250,0))] 
+          [mask-size:100%_100%] [mask-repeat:no-repeat] 
+          [-webkit-mask-image:linear-gradient(to_right,rgba(234,242,250,1),rgba(234,242,250,0))]"
+        />
+        {/* 🪄 Right Mask - matches #EAF2FA */}
+        <div
+          className="absolute right-0 top-0 h-full w-24 bg-[#EAF2FA] z-10 pointer-events-none 
+          [mask-image:linear-gradient(to_left,rgba(234,242,250,1),rgba(234,242,250,0))] 
+          [mask-size:100%_100%] [mask-repeat:no-repeat] 
+          [-webkit-mask-image:linear-gradient(to_left,rgba(234,242,250,1),rgba(234,242,250,0))]"
+        />
         <motion.div
           ref={carouselRef}
           className="cursor-grab active:cursor-grabbing px-8 touch-pan-x"
