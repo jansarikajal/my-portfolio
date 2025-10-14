@@ -59,7 +59,8 @@ export default function Industries() {
           Industries & Experience
         </h2>
         <p className="text-[#3a3838] text-[16px] md:text-[18px] xl:text-[18px] 2xl:text-[24px] font-medium font-hiragino">
-          Lorem ipsum dolor sit amet consectetur adipiscing elit. Malesuada nunc vitae egestas.
+          I’ve delivered impactful digital solutions across diverse industries — from healthcare and education to social networking and fintech.
+Each project reflects innovation, performance, and user-centered design tailored to business goals.
         </p>
       </div>
 

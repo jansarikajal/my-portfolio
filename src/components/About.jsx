@@ -114,7 +114,7 @@ const AboutMe = () => {
             font-hiragino font-regular 
             text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
             leading-[1.4] md:leading-[1.3] tracking-normal 
-            text-black
+            text-black mb-4
           "
           // className="text-black max-w-lg mb-6 text-base sm:text-lg md:text-xl font-hiragino font-regular"
           >
