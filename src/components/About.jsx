@@ -1,45 +1,67 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import profilePic from "../assets/kajal.png";
-
+import { Car, HeartPulse, Users, Video, ShieldCheck, Utensils, GraduationCap, CreditCard } from "lucide-react";
+import ReactIcon from '../assets/icons/React.png'
+import ReduxIcon from '../assets/icons/Redux.png'
+import GraphQLIcon from '../assets/icons/GraphQL.png'
+import MaterialUIIcon from '../assets/icons/Material UI.png'
 const projects = [
   {
     title: "Credit Card Management System (Fintech)",
+    techStack:[ReactIcon, ReduxIcon, GraphQLIcon, MaterialUIIcon],
+    icon: CreditCard,
+    // description:
+    //   "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards and profile management using React, Redux, GraphQL, and Material UI. This project improved visibility for finance teams and simplified expense management across departments.",
     description:
-      "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards and profile management using React, Redux, GraphQL, and Material UI. This project improved visibility for finance teams and simplified expense management across departments.",
+      "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards, analytics, and profile management using React, Redux, GraphQL, and Material UI. Optimized rendering and data fetching for faster load times and smoother user interactions. This project improved visibility for finance teams, reduced manual tracking by 40%, and streamlined expense management across departments, leading to more efficient financial reporting and decision-making.",
   },
   {
     title: "Social Selling App(Automotive)",
+    techStack:[],
+    icon: Car,
     description:
       "Created a responsive platform that enabled users to engage in social selling. Implemented custom animations, social login options, and Stripe payment integration while ensuring seamless REST API connectivity. The application streamlined user engagement and transactions.",
   },
   {
     title: "Food Delivery App(Hospitality)",
+    techStack:[],
+    icon: Utensils,
     description:
       "Built a custom delivery solution for a Japanese restaurant in the USA. Fixed issues with social login and geolocation APIs, ensuring accurate delivery tracking and smoother ordering. Helped the restaurant reduce reliance on third-party platforms.",
   },
   {
     title: " Mood Analysis Platform(Education)",
+    techStack:[],
+    icon: GraduationCap,
     description:
       "Developed a mood reporting and analysis feature for student wellbeing in an education app. Integrated Stripe subscriptions for monetization, combining learning with emotional health insights for educators and students.",
   },
   {
     title: "Mediyoga App(Health & Fitness)",
+    techStack:[],
+    icon: HeartPulse,
     description:
       "Delivered a Mediyoga mobile app for exclusive fitness and yoga content. Built offline video streaming, syncing, and integrated Apple Pay & Stripe for content access — expanding Mediyoga’s digital reach.",
   },
   {
     title: "Motorcycle Insurance App(Insurance)",
+    techStack:[],
+    icon: ShieldCheck,
     description:
       "Developed a React Native app for managing motorcycle insurance. Integrated Stripe payments, REST APIs, and Lottie animations. The app reached 5,000+ downloads, providing customers with a modern insurance solution.",
   },
   {
     title: "Community App(Social Networking)",
+    techStack:[],
+    icon: Users,
     description:
       "Built a social networking app supporting geolocation, real-time messaging, Firebase notifications, and Lottie animations. Enhanced engagement and community retention with a dynamic user experience.",
   },
   {
     title: "Live Conferencing Platform(Media & eLearning)",
+    techStack:[],
+    icon: Video,
     description:
       "Developed an interactive eLearning platform with live video conferencing using React, Redux, Agora.io, and Stripe payments. Enabled educators to host interactive sessions and structured learning experiences in real time.",
   },
@@ -109,8 +131,8 @@ const AboutMe = () => {
           className="flex-1 max-w-xl text-center md:text-left"
         >
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-black mb-4 font-hiragino font-medium">About Me:</h2>
-          <p 
-          className="
+          <p
+            className="
             font-hiragino font-regular 
             text-[14px] sm:text-[15px] md:text-[16px] lg:text-[16px] xl:text-[16px] 2xl:text-[24px] 
             leading-[1.4] md:leading-[1.3] tracking-normal 
@@ -190,6 +212,9 @@ const AboutMe = () => {
 
             <div className="bg-[#F2F6F8] p-4 sm:p-6 rounded-lg shadow-inner relative">
               <AnimatePresence mode="wait">
+                <div className="mb-2">
+                  {React.createElement(projects[currentIndex].icon, { className: "h-8 w-8 text-gray-800" })}
+                </div>
                 <motion.div
                   key={projects[currentIndex].title}
                   initial={{ opacity: 0, x: 50 }}
@@ -203,6 +228,20 @@ const AboutMe = () => {
                   <p className="text-gray-700 text-sm sm:text-base font-hiragino font-medium">
                     {projects[currentIndex].description}
                   </p>
+
+                  <div className="flex space-x-4 mt-3">
+                    {projects[currentIndex].techStack.map((TechIcon, index) => (
+                      <div key={index} className="flex flex-col items-center">
+                        <img
+                          src={TechIcon} // path to tech image
+                          alt={TechIcon}
+                          className="h-6 w-6"
+                        />
+                        {/* Optional label */}
+                        {/* <span className="text-xs mt-1">{projects[currentIndex].techLabels[index]}</span> */}
+                      </div>
+                    ))}
+                  </div>
                 </motion.div>
               </AnimatePresence>
 

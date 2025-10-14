@@ -1,23 +1,3 @@
-// import React from "react";
-
-// const Navbar = () => {
-//   return (
-//     <nav className="fixed w-full bg-white shadow-md p-4 flex justify-between items-center z-50">
-//       <h1 className="font-bold text-xl">Kajal Jansari</h1>
-//       <ul className="flex space-x-6">
-//         <li><a href="#hero" className="hover:text-blue-500">Home</a></li>
-//         <li><a href="#about" className="hover:text-blue-500">About</a></li>
-//         <li><a href="#projects" className="hover:text-blue-500">Projects</a></li>
-//         <li><a href="#skills" className="hover:text-blue-500">Skills</a></li>
-//         <li><a href="#contact" className="hover:text-blue-500">Contact</a></li>
-//         <li><DarkModeToggle /></li>
-//       </ul>
-//     </nav>
-//   );
-// };
-
-// export default Navbar;
-
 import React, { useState } from 'react';
 
 const Navbar = () => {
@@ -34,11 +14,13 @@ const Navbar = () => {
           {/* Logo - Left aligned */}
           <div className="flex-shrink-0">
             <div className="h-12 flex items-center justify-center">
-              <span className="text-black-600 font-semibold font-kanit text-[28px]">Kajal Jansari</span>
+              <span className="text-black-600 font-semibold font-kanit text-[28px]">
+                Kajal Jansari
+              </span>
             </div>
           </div>
 
-          {/* Desktop Navigation - Right aligned with spacing */}
+          {/* Desktop Navigation */}
           <div className="hidden md:block">
             <div className="flex items-center space-x-8">
               <a
@@ -65,11 +47,14 @@ const Navbar = () => {
               >
                 Industries
               </a>
-              <button 
-              className="bg-[#DA2C38] hover:bg-[#b8242f] text-white px-6 py-2 rounded-md text-base font-semibold font-kanit text-[20px] transition-colors duration-200 shadow-sm"
+              <a
+                href="https://calendly.com/jansarikajal17091995/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-[#DA2C38] hover:bg-[#b8242f] text-white px-6 py-2 rounded-md text-base font-semibold font-kanit text-[20px] transition-colors duration-200 shadow-sm"
               >
                 Contact
-              </button>
+              </a>
             </div>
           </div>
 
@@ -120,7 +105,7 @@ const Navbar = () => {
         {/* Mobile Navigation Menu */}
         <div className={`${isMenuOpen ? 'block' : 'hidden'} md:hidden`}>
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
-             <a
+            <a
               href="#projects"
               className="text-gray-700 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
               onClick={() => setIsMenuOpen(false)}
@@ -135,11 +120,11 @@ const Navbar = () => {
               About
             </a>
             <a
-              href="#service"
+              href="#services"
               className="text-gray-700 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
               onClick={() => setIsMenuOpen(false)}
             >
-              Service
+              Services
             </a>
             <a
               href="#industries"
@@ -148,14 +133,15 @@ const Navbar = () => {
             >
               Industries
             </a>
-            <button 
-              className="w-full bg-[#DA2C38] hover:bg-[#b8242f] text-white px-4 py-2 rounded-md text-base font-semibold font-kanit text-[20px] transition-colors duration-200 shadow-sm  mt-2"
-
-              // className="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-base font-medium transition-colors duration-200 shadow-sm mt-2"
+            <a
+              href="https://calendly.com/jansarikajal17091995/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full block bg-[#DA2C38] hover:bg-[#b8242f] text-white px-4 py-2 rounded-md text-base font-semibold font-kanit text-[20px] transition-colors duration-200 shadow-sm mt-2 text-center"
               onClick={() => setIsMenuOpen(false)}
             >
               Contact
-            </button>
+            </a>
           </div>
         </div>
       </div>

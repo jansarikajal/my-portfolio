@@ -110,7 +110,7 @@
 // src/components/Industries.jsx
 import { useRef, useEffect, useState } from "react";
 import { motion, useMotionValue } from "framer-motion";
-import { Car, HeartPulse, Users, Video, ShieldCheck, Utensils, GraduationCap } from "lucide-react";
+import { Car, HeartPulse, Users, Video, ShieldCheck, Utensils, GraduationCap, CreditCard } from "lucide-react";
 
 const industries = [
   { id: 1, title: "Automotive", Icon: Car },
@@ -120,6 +120,7 @@ const industries = [
   { id: 5, title: "Insurance", Icon: ShieldCheck },
   { id: 6, title: "Social Networking", Icon: Users },
   { id: 7, title: "Media & eLearning", Icon: Video },
+  { id: 8, title: "Fintech", Icon: Video },
 ];
 
 export default function Industries() {

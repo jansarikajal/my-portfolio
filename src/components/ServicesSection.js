@@ -53,11 +53,11 @@ export default function Services() {
               className="font-regular text-[16px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[20px] 2xl-text-[20px] leading-[100%] tracking-[0] text-black font-hiragino mb-6"
               style={{ verticalAlign: 'middle' }}
             >{service.description}</p>
-            <ul className="space-y-2 mb-4 text-left">
+            <ul className="space-y-4 mb-4 text-left">
               {service.technologies.map((tech, idx) => (
                 <li
                   key={idx}
-                  className="flex items-center font-medium text-[12px] sm:text-[15px] md:text-[16px] leading-[100%] tracking-[0] font-hiragino"
+                  className="flex items-center font-medium text-[12px] sm:text-[14px] md:text-[14px] leading-[100%] tracking-[0] font-hiragino"
                   style={{ verticalAlign: 'middle', color: '#3A3838' }}
                 >
                   <img src={tickCircleIcon} alt="Tick" className="w-5 h-5 mr-2" /> {tech}

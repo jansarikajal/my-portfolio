@@ -19,15 +19,23 @@ export default function Footer() {
         {/* Left content */}
         <div className="mb-10 md:mb-0 text-left">
           <h2 className="text-[28px] 2xl:text-[32px] text-white font-medium mb-2 font-hiragino">Let’s work together!</h2>
-          <p className="mb-6 text-white text-[16px] 2xl:text-[18px] font-medium font-hiragino">jansarikajal17091995@gmail.com</p>
+          <p className="mb-6 text-white text-[16px] 2xl:text-[18px] font-medium font-hiragino">
+            <a
+              href="mailto:jansarikajal17091995@gmail.com"
+              className="hover:underline"
+            >
+            jansarikajal17091995@gmail.com
+          </a></p>
 
           <h3 className="text-[28px] 2xl:text-[32px] text-white font-medium mb-1 font-hiragino">Quick Links</h3>
           <div className="flex flex-wrap gap-4 mb-4">
             <a href="#about" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">About</a>
-            <a href="#service" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Service</a>
-            <a href="#project" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Project</a>
+            <a href="#services" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Service</a>
+            <a href="#projects" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Project</a>
             <a href="#industries" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Industries</a>
-            <a href="#contact" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Contact</a>
+            <a href="https://calendly.com/jansarikajal17091995/30min"
+              target="_blank"
+              rel="noopener noreferrer" className="text-white underline hover:text-blue-400 text-[16px] 2xl:text-[18px] font-hiragino">Contact</a>
           </div>
 
           <h3 className="text-[28px] 2xl:text-[32px] text-white font-medium mb-1 font-hiragino">Socials</h3>
