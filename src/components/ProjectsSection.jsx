@@ -183,7 +183,7 @@ const ProjectsSection = () => {
         {/*  // mb-[37px] */}
         {/* Left Text Section */}
         <motion.div
-          className="flex-1 max-w-xl text-center md:text-left"
+          // className="flex-1 max-w-xl text-center md:text-left"
           initial={{ opacity: 0, x: -60 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
@@ -212,7 +212,7 @@ const ProjectsSection = () => {
             I’ve worked on a wide range of projects across industries, building fast, engaging, and user-focused digital products. From developing a Social Selling App with Stripe payments and custom animations to creating a Food Delivery App that improved geolocation and delivery tracking. In Education, I built a Mood Analysis Platform supporting student wellbeing with Stripe subscriptions. For Health & Fitness, I delivered the Mediyoga App featuring offline video streaming and Apple Pay. I also developed a Motorcycle Insurance App with Stripe and Lottie animations, achieving 5,000+ downloads. My Social Networking App enabled real-time chat and geolocation features, while my Media & eLearning Platform blended live conferencing and on-demand learning using Agora.io and React Native technologies.
           </p>
           {/* Skill Buttons */}
-          {!showMore && <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
+          {/* {!showMore && <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
             {[
               "React native", "React", "Redux", "JavaScript", "REST API", "GraphQL"
             ].map(
@@ -226,21 +226,36 @@ const ProjectsSection = () => {
                 </motion.button>
               )
             )}
-          </div>}
+          </div>} */}
 
           {/* Read More Button */}
-          <motion.button
+          {/* <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => setShowMore(!showMore)}
             className="bg-[#E94E4E] text-white px-4 sm:px-5 py-2 rounded-md font-medium shadow-md font-hiragino font-medium"
           >
             {showMore ? "Show Less" : "Read More..."}
-          </motion.button>
+          </motion.button> */}
+          <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
+            {[
+              "React native", "React", "Redux", "JavaScript", "REST API", "GraphQL"
+            ].map(
+              (skill, i) => (
+                <motion.button
+                  key={i}
+                  whileHover={{ scale: 1.05 }}
+                  className="px-3 py-1 sm:px-4 sm:py-2 bg-gray-300 text-xs sm:text-sm rounded-md shadow-sm font-hiragino font-medium"
+                >
+                  {skill}
+                </motion.button>
+              )
+            )}
+          </div>
         </motion.div>
 
         {/* Right Image (tilted card) */}
-        <motion.div
+        {/* <motion.div
           className="flex-1 flex justify-center md:justify-end w-full max-w-[550px]"
           initial={{ opacity: 0, rotate: -6, y: 40 }}
           animate={{ opacity: 1, rotate: 0, y: 0 }}
@@ -249,7 +264,7 @@ const ProjectsSection = () => {
           <div
             className="
             w-full 
-            aspect-[528/481]    /* preserve ratio */
+            aspect-[528/481]
             max-w-[300px] sm:max-w-[320px] md:max-w-[360px] lg:max-w-[420px] xl:max-w-[460px] 2xl:max-w-[528px]
             bg-gray-300 rounded-md shadow-lg 
             rotate-[-3deg] hover:rotate-0 
@@ -271,11 +286,11 @@ const ProjectsSection = () => {
                   "
             />
           </div>
-        </motion.div>
+        </motion.div> */}
       </div>
       {/* Expanded Section */}
       <AnimatePresence>
-        {showMore && (
+        {/* {showMore && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
@@ -283,7 +298,7 @@ const ProjectsSection = () => {
             transition={{ duration: 0.6 }}
             className="mt-8 sm:mt-12 max-w-4xl w-full bg-white shadow-lg rounded-xl p-4 sm:p-8 font-hiragino font-medium"
           >
-            {/* Core Expertise */}
+            {/* Core Expertise *
             <h3 className="text-xl sm:text-2xl font-bold mb-4 font-hiragino font-medium">Core Expertise</h3>
             <ul className="list-disc list-inside text-gray-700 space-y-2 mb-8 text-sm sm:text-base font-hiragino font-medium">
               <li>
@@ -302,6 +317,71 @@ const ProjectsSection = () => {
                 <strong>Collaboration:</strong> Firebase, third-party integrations
               </li>
             </ul>
+
+            {/* Project Highlights *
+            <h3 className="text-xl sm:text-2xl font-bold mb-4 font-hiragino font-medium">Project Highlights</h3>
+
+            <div className="bg-[#F2F6F8] p-4 sm:p-6 rounded-lg shadow-inner relative">
+              <AnimatePresence mode="wait">
+                <div className="mb-2">
+                  {React.createElement(projects[currentIndex].icon, { className: "h-8 w-8 text-gray-800" })}
+                </div>
+                <motion.div
+                  key={projects[currentIndex].title}
+                  initial={{ opacity: 0, x: 50 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -50 }}
+                  transition={{ duration: 0.5 }}
+                >
+                  <h4 className="font-bold mb-2 text-base sm:text-lg font-hiragino font-medium">
+                    {projects[currentIndex].title}
+                  </h4>
+                  <p className="text-gray-700 text-sm sm:text-base font-hiragino font-medium">
+                    {projects[currentIndex].description}
+                  </p>
+
+                  <div className="flex space-x-4 mt-3">
+                    {projects[currentIndex].techStack.map((TechIcon, index) => (
+                      <div key={index} className="flex flex-col items-center">
+                        <img
+                          src={TechIcon} // path to tech image
+                          alt={TechIcon}
+                          className="h-6 w-6"
+                        />
+                        {/* Optional label *
+                        {/* <span className="text-xs mt-1">{projects[currentIndex].techLabels[index]}</span> *
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
+              </AnimatePresence>
+
+              {/* Navigation Buttons *
+              <div className="flex justify-center gap-4 mt-6">
+                <button
+                  onClick={prevProject}
+                  className="p-2 sm:p-3 bg-white rounded-full shadow-md hover:bg-gray-100 transition"
+                >
+                  ⬅
+                </button>
+                <button
+                  onClick={nextProject}
+                  className="p-2 sm:p-3 bg-white rounded-full shadow-md hover:bg-gray-100 transition"
+                >
+                  ➡
+                </button>
+              </div>
+            </div>
+          </motion.div>
+        )} */}
+        <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.6 }}
+            className="max-w-4xl w-full bg-white shadow-lg rounded-xl p-4 sm:p-8 font-hiragino font-medium"
+          >
+           
 
             {/* Project Highlights */}
             <h3 className="text-xl sm:text-2xl font-bold mb-4 font-hiragino font-medium">Project Highlights</h3>
@@ -357,8 +437,27 @@ const ProjectsSection = () => {
                 </button>
               </div>
             </div>
+
+             {/* Core Expertise */}
+            <h3 className="text-xl sm:text-2xl font-bold mt-8 mb-4 font-hiragino font-medium">Core Expertise</h3>
+            <ul className="list-disc list-inside text-gray-700 space-y-2 text-sm sm:text-base font-hiragino font-medium">
+              <li>
+                <strong>Frontend:</strong> React.js, React Native, Redux, JavaScript (ES6+), HTML, CSS
+              </li>
+              <li>
+                <strong>APIs:</strong> REST APIs, GraphQL
+              </li>
+              <li>
+                <strong>Payments:</strong> Stripe, Apple Pay
+              </li>
+              <li>
+                <strong>UI/UX:</strong> Material UI, responsive design, Lottie animations
+              </li>
+              <li>
+                <strong>Collaboration:</strong> Firebase, third-party integrations
+              </li>
+            </ul>
           </motion.div>
-        )}
       </AnimatePresence>
     </section>
   );
