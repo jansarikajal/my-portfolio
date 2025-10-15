@@ -1,85 +1,100 @@
-import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import React  from "react";
+import { motion } from "framer-motion";
 import profilePic from "../assets/kajal.png";
-import { Car, HeartPulse, Users, Video, ShieldCheck, Utensils, GraduationCap, CreditCard } from "lucide-react";
-import ReactIcon from '../assets/icons/React.png'
-import ReduxIcon from '../assets/icons/Redux.png'
-import GraphQLIcon from '../assets/icons/GraphQL.png'
-import MaterialUIIcon from '../assets/icons/Material UI.png'
-const projects = [
-  {
-    title: "Credit Card Management System (Fintech)",
-    techStack:[ReactIcon, ReduxIcon, GraphQLIcon, MaterialUIIcon],
-    icon: CreditCard,
-    // description:
-    //   "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards and profile management using React, Redux, GraphQL, and Material UI. This project improved visibility for finance teams and simplified expense management across departments.",
-    description:
-      "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards, analytics, and profile management using React, Redux, GraphQL, and Material UI. Optimized rendering and data fetching for faster load times and smoother user interactions. This project improved visibility for finance teams, reduced manual tracking by 40%, and streamlined expense management across departments, leading to more efficient financial reporting and decision-making.",
-  },
-  {
-    title: "Social Selling App(Automotive)",
-    techStack:[],
-    icon: Car,
-    description:
-      "Created a responsive platform that enabled users to engage in social selling. Implemented custom animations, social login options, and Stripe payment integration while ensuring seamless REST API connectivity. The application streamlined user engagement and transactions.",
-  },
-  {
-    title: "Food Delivery App(Hospitality)",
-    techStack:[],
-    icon: Utensils,
-    description:
-      "Built a custom delivery solution for a Japanese restaurant in the USA. Fixed issues with social login and geolocation APIs, ensuring accurate delivery tracking and smoother ordering. Helped the restaurant reduce reliance on third-party platforms.",
-  },
-  {
-    title: " Mood Analysis Platform(Education)",
-    techStack:[],
-    icon: GraduationCap,
-    description:
-      "Developed a mood reporting and analysis feature for student wellbeing in an education app. Integrated Stripe subscriptions for monetization, combining learning with emotional health insights for educators and students.",
-  },
-  {
-    title: "Mediyoga App(Health & Fitness)",
-    techStack:[],
-    icon: HeartPulse,
-    description:
-      "Delivered a Mediyoga mobile app for exclusive fitness and yoga content. Built offline video streaming, syncing, and integrated Apple Pay & Stripe for content access — expanding Mediyoga’s digital reach.",
-  },
-  {
-    title: "Motorcycle Insurance App(Insurance)",
-    techStack:[],
-    icon: ShieldCheck,
-    description:
-      "Developed a React Native app for managing motorcycle insurance. Integrated Stripe payments, REST APIs, and Lottie animations. The app reached 5,000+ downloads, providing customers with a modern insurance solution.",
-  },
-  {
-    title: "Community App(Social Networking)",
-    techStack:[],
-    icon: Users,
-    description:
-      "Built a social networking app supporting geolocation, real-time messaging, Firebase notifications, and Lottie animations. Enhanced engagement and community retention with a dynamic user experience.",
-  },
-  {
-    title: "Live Conferencing Platform(Media & eLearning)",
-    techStack:[],
-    icon: Video,
-    description:
-      "Developed an interactive eLearning platform with live video conferencing using React, Redux, Agora.io, and Stripe payments. Enabled educators to host interactive sessions and structured learning experiences in real time.",
-  },
-];
+// import { Car, HeartPulse, Users, Video, ShieldCheck, Utensils, GraduationCap, CreditCard } from "lucide-react";
+// import ReactIcon from '../assets/icons/React.png'
+// import ReduxIcon from '../assets/icons/Redux.png'
+// import GraphQLIcon from '../assets/icons/GraphQL.png'
+// import MaterialUIIcon from '../assets/icons/Material UI.png';
+// import JavascriptIcon from '../assets/icons/JavaScript.png';
+// import TypeScriptIcon from '../assets/icons/TypeScript.png';
+// import HTML5Icon from '../assets/icons/HTML5.png';
+// import CSS3Icon from '../assets/icons/CSS3.png';
+// import stripeIcon from '../assets/icons/stripe.png';
+// import applePayIcon from '../assets/icons/apple-pay.png'
+// import GitIcon from '../assets/icons/Git.png';
+// import GitHubIcon from '../assets/icons/GitHub.png';
+// import TailwindCSSIcon from '../assets/icons/TailwindCSS.png';
+// import FramerMotionIcon from '../assets/icons/FramerMotion.png';
+// import FirebaseIcon from '../assets/icons/Firebase.png';
+// import StripeIcon from '../assets/icons/Stripe.png';
+
+// const projects = [
+//   {
+//     title: "Credit Card Management System (Fintech)",
+//     techStack: [ReactIcon, ReduxIcon, GraphQLIcon, MaterialUIIcon, TypeScriptIcon, JavascriptIcon, HTML5Icon, CSS3Icon],
+//     icon: CreditCard,
+//     // description:
+//     //   "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards and profile management using React, Redux, GraphQL, and Material UI. This project improved visibility for finance teams and simplified expense management across departments.",
+//     description:
+//       "Developed a web application that allowed employees to manage company-issued credit cards and track expenses by category. Built features such as dashboards, analytics, and profile management using React, Redux, GraphQL, and Material UI. Optimized rendering and data fetching for faster load times and smoother user interactions. This project improved visibility for finance teams, reduced manual tracking by 40%, and streamlined expense management across departments, leading to more efficient financial reporting and decision-making.",
+//   },
+//   {
+//     title: "Motorcycle Insurance App(Insurance)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon, stripeIcon],
+//     icon: ShieldCheck,
+//     description:
+//       "Developed a React Native app for managing motorcycle insurance. Integrated Stripe payments, REST APIs, and Lottie animations. The app reached 5,000+ downloads, providing customers with a modern insurance solution.",
+//   },
+//   {
+//     title: "Mediyoga App(Health & Fitness)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon, applePayIcon],
+//     icon: HeartPulse,
+//     description:
+//       "Delivered a Mediyoga web application offering exclusive fitness and yoga content with offline access and secure payments. Implemented progressive caching for faster load times, offline video playback, and Apple Pay integration for premium content. Optimized API calls and UI rendering, achieving a 35% faster page load time and 40% increase in user engagement. The platform successfully expanded Mediyoga’s digital reach, allowing users to seamlessly access content across devices.",
+//   },
+//   {
+//     title: "Community App(Social Networking)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon],
+//     icon: Users,
+//     description:
+//       "Built a social networking web application featuring real-time messaging, geolocation-based interactions, and Firebase push notifications for instant updates. Integrated Lottie animations for an engaging user interface and optimized socket communication for smooth message delivery. Improved app responsiveness by 30%, reduced message latency by 45%, and increased daily active users by 50% through better engagement and dynamic community experiences.",
+//   },
+//   {
+//     title: "Live Conferencing Platform(Media & eLearning)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon, HTML5Icon, CSS3Icon, stripeIcon],
+//     icon: Video,
+//     description:
+//       "Developed an interactive eLearning platform with live video conferencing using React, Redux, Agora.io, and Stripe payments. Enabled educators to host interactive sessions and structured learning experiences in real time.",
+//   },
+//   {
+//     title: "Social Selling App(Automotive)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon, HTML5Icon, CSS3Icon, stripeIcon],
+//     icon: Car,
+//     description:
+//       "Created a responsive web platform that enabled users to engage in social selling. Implemented custom animations, social login options, and Stripe payment integration while ensuring seamless REST API connectivity. Optimized frontend rendering and API calls for faster load times and smooth user interactions. The application increased user engagement by 35%, streamlined transactions, and simplified the social selling workflow, leading to higher conversion rates and improved overall platform efficiency.",
+//   },
+//   {
+//     title: "Food Delivery App(Hospitality)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon],
+//     icon: Utensils,
+//     description:
+//       "Built a custom delivery solution for a Japanese restaurant in the USA. Fixed issues with social login and geolocation APIs, ensuring accurate delivery tracking and smoother ordering. Helped the restaurant reduce reliance on third-party platforms.",
+//   },
+//   {
+//     title: " Mood Analysis Platform(Education)",
+//     techStack: [ReactIcon, ReduxIcon, JavascriptIcon, HTML5Icon, CSS3Icon],
+//     icon: GraduationCap,
+//     description:
+//       "Developed a mood reporting and analysis feature for student wellbeing in an education app. Integrated Stripe subscriptions for monetization, combining learning with emotional health insights for educators and students.",
+//   },
+
+
+// ];
 
 const AboutMe = () => {
-  const [showMore, setShowMore] = useState(false);
-  const [currentIndex, setCurrentIndex] = useState(0);
+  // const [showMore, setShowMore] = useState(true);
+  // const [currentIndex, setCurrentIndex] = useState(0);
 
-  const nextProject = () => {
-    setCurrentIndex((prev) => (prev + 1) % projects.length);
-  };
+  // const nextProject = () => {
+  //   setCurrentIndex((prev) => (prev + 1) % projects.length);
+  // };
 
-  const prevProject = () => {
-    setCurrentIndex((prev) =>
-      prev === 0 ? projects.length - 1 : prev - 1
-    );
-  };
+  // const prevProject = () => {
+  //   setCurrentIndex((prev) =>
+  //     prev === 0 ? projects.length - 1 : prev - 1
+  //   );
+  // };
 
   return (
     <section id="about" className="flex flex-col items-center px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 mb-[57px]">
@@ -149,7 +164,7 @@ const AboutMe = () => {
           </p>
 
           {/* Skill Buttons */}
-          {!showMore && <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
+          {/* {!showMore && <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
             {[
               "React native", "React", "Redux", "JavaScript", "REST API", "GraphQL"
             ].map(
@@ -163,22 +178,22 @@ const AboutMe = () => {
                 </motion.button>
               )
             )}
-          </div>}
+          </div>} */}
 
           {/* Read More Button */}
-          <motion.button
+          {/* <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => setShowMore(!showMore)}
             className="bg-[#E94E4E] text-white px-4 sm:px-5 py-2 rounded-md font-medium shadow-md font-hiragino font-medium"
           >
             {showMore ? "Show Less" : "Read More..."}
-          </motion.button>
+          </motion.button> */}
         </motion.div>
       </div>
 
       {/* Expanded Section */}
-      <AnimatePresence>
+      {/* <AnimatePresence>
         {showMore && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
@@ -187,7 +202,7 @@ const AboutMe = () => {
             transition={{ duration: 0.6 }}
             className="mt-8 sm:mt-12 max-w-4xl w-full bg-white shadow-lg rounded-xl p-4 sm:p-8 font-hiragino font-medium"
           >
-            {/* Core Expertise */}
+            {/* Core Expertise *
             <h3 className="text-xl sm:text-2xl font-bold mb-4 font-hiragino font-medium">Core Expertise</h3>
             <ul className="list-disc list-inside text-gray-700 space-y-2 mb-8 text-sm sm:text-base font-hiragino font-medium">
               <li>
@@ -207,7 +222,7 @@ const AboutMe = () => {
               </li>
             </ul>
 
-            {/* Project Highlights */}
+            {/* Project Highlights 
             <h3 className="text-xl sm:text-2xl font-bold mb-4 font-hiragino font-medium">Project Highlights</h3>
 
             <div className="bg-[#F2F6F8] p-4 sm:p-6 rounded-lg shadow-inner relative">
@@ -237,15 +252,15 @@ const AboutMe = () => {
                           alt={TechIcon}
                           className="h-6 w-6"
                         />
-                        {/* Optional label */}
-                        {/* <span className="text-xs mt-1">{projects[currentIndex].techLabels[index]}</span> */}
+                        {/* Optional label *
+                        {/* <span className="text-xs mt-1">{projects[currentIndex].techLabels[index]}</span> *
                       </div>
                     ))}
                   </div>
                 </motion.div>
               </AnimatePresence>
 
-              {/* Navigation Buttons */}
+              {/* Navigation Buttons *
               <div className="flex justify-center gap-4 mt-6">
                 <button
                   onClick={prevProject}
@@ -263,7 +278,7 @@ const AboutMe = () => {
             </div>
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence> */}
     </section>
   )
 }

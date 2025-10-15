@@ -120,7 +120,7 @@ const industries = [
   { id: 5, title: "Insurance", Icon: ShieldCheck },
   { id: 6, title: "Social Networking", Icon: Users },
   { id: 7, title: "Media & eLearning", Icon: Video },
-  { id: 8, title: "Fintech", Icon: Video },
+  { id: 8, title: "Fintech", Icon: CreditCard },
 ];
 
 export default function Industries() {
