@@ -79,7 +79,7 @@
 
 import React, { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import profilePic from "../assets/ProjectWorkedOn.png";
+import profilePic from "../assets/ProjectWorkedOn.svg";
 import { Car, HeartPulse, Users, Video, ShieldCheck, Utensils, GraduationCap, CreditCard } from "lucide-react";
 import ReactIcon from '../assets/icons/React.png'
 import ReduxIcon from '../assets/icons/Redux.png'
@@ -156,7 +156,7 @@ const projects = [
 ];
 
 const ProjectsSection = () => {
-  const [showMore, setShowMore] = useState(true);
+  const [showMore, setShowMore] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const nextProject = () => {
@@ -254,7 +254,7 @@ const ProjectsSection = () => {
             bg-gray-300 rounded-md shadow-lg 
             rotate-[-3deg] hover:rotate-0 
             transition-transform duration-500
-            bg-gradient-to-tr from-pink-200 to-orange-100
+            bg-gradient-to-tr from-pink-200 to-orange-100 
           "
           >
             <img
@@ -263,7 +263,7 @@ const ProjectsSection = () => {
               className="
                     absolute inset-0 
                     w-full h-full 
-                    object-cover 
+                    object-contain 
                     rounded-xl 
                     transition-transform duration-500 
                     hover:scale-105
